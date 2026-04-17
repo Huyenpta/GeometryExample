@@ -9,10 +9,13 @@ public class Cylinder
     
     public void Process()
     {
-        Console.Write("Enter radius: ");
+        
+        Console.WriteLine("Enter the dimensions of the cylinder"); 
+        
+        Console.Write("Radius: "); 
         r = double.Parse(Console.ReadLine());
 
-        Console.Write("Enter height: ");
+        Console.Write("Height: "); 
         h = double.Parse(Console.ReadLine());
 
         baseA = r * r * Math.PI;
